@@ -1,0 +1,56 @@
+{
+    "books": [
+        {
+            "id": "B-R35AQ",
+            "title": "Ramayan",
+            "author": "Valmiki",
+            "total_copies": 123,
+            "available_copies": 122,
+            "added_on": "2026-12-01 22:48:02"
+        },
+        {
+            "id": "B-4WGZ2",
+            "title": "Seven",
+            "author": "Bradd Pitt",
+            "total_copies": 34,
+            "available_copies": 34,
+            "added_on": "2026-12-01 22:49:36"
+        },
+        {
+            "id": "B-D6GL8",
+            "title": "Game of Thrones",
+            "author": "Allen",
+            "total_copies": 25,
+            "available_copies": 25,
+            "added_on": "2026-12-02 00:29:02"
+        },
+        {
+            "id": "B-M90YR",
+            "title": "Paradise",
+            "author": "Indra",
+            "total_copies": 5,
+            "available_copies": 5,
+            "added_on": "2026-12-02 00:48:10"
+        }
+    ],
+    "members": [
+        {
+            "id": "M-6YVOF",
+            "name": "Aditya",
+            "email": "rishi@223",
+            "borrowed": [
+                {
+                    "book_id": "B-R35AQ",
+                    "title": "Ramayan",
+                    "borrow_on": "2026-12-02 17:57:52"
+                }
+            ]
+        },
+        {
+            "id": "M-EHV9Q",
+            "name": "Akarsh",
+            "email": "akarsh@123",
+            "borrowed": []
+        }
+    ]
+}
